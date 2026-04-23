@@ -1,0 +1,23 @@
+# Python environments
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Veritabanı dosyaları (Git'e atılmaması önerilir, ancak projede örnek olarak isteniyorsa yorum satırından çıkarabilirsiniz)
+# veri/*.db
+# veri/*.sqlite3
+
+# Streamlit
+.streamlit/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
