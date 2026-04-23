@@ -95,20 +95,14 @@ Aşağıdaki ekran görüntüleri projenin nasıl göründüğüne dair referans
 > 
 > *Uygulamayı çalıştırdığınızda sizi karşılayacak ana ekran. En üstte özet KPI'lar ve hemen altında grafikler yer alır.*
 > ![Dashboard Ekran Görüntüsü](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-> <img src="https://via.placeholder.com/1000x500.png?text=E-Ticaret+Streamlit+Dashboard+Arayuzu" alt="Dashboard Ana Ekranı" width="100%">
+> <img width="1827" height="810" alt="image" src="https://github.com/user-attachments/assets/f508f068-6911-4ff6-aec1-30cbc6641fe7" />
+
 
 > **2. Terminal Üzerinden Otonom Veri Çekimi İşlemi**
 > 
 > *`veri_yukleyici.py` veya `otopilot.py` çalıştığında arka planda API üzerinden akan veri trafiğinin özeti.*
 > ![Log Görüntüsü](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-> <img src="https://via.placeholder.com/800x250.png?text=100+Urun+ve+350+Yorum+Veritabanina+Yuklendi..." alt="Terminal Çıktısı" width="100%">
-
-> **3. Otopilot Aktif Durumu**
->
-> *`otopilot.py` çalışırken arkada nasıl beklediğini gösteren terminal ekranı.*
-> ![Log Görüntüsü](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-> <img src="https://via.placeholder.com/800x150.png?text=Saat+03:00+-+Otomatik+Pilot+devreye+girdi!" alt="Otopilot Çıktısı" width="100%">
-
+> <img width="718" height="416" alt="image" src="https://github.com/user-attachments/assets/7fe5fb35-de38-4efb-ac27-5bfe4e8402b6" />
 ---
 
 ## 📂 Klasör Yapısı
